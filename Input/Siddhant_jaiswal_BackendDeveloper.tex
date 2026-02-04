@@ -1,0 +1,180 @@
+%-------------------------
+% Resume in LaTeX - Backend SDE (Final)
+%-------------------------
+\documentclass[a4paper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-0.55in}
+\addtolength{\textheight}{1.07in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\titleformat{\section}
+  {\vspace{-6pt}\scshape\raggedright\large}
+  {}{0em}{}[\color{black}\titlerule \vspace{-6pt}]
+
+\newcommand{\resumeItem}[1]{\item\small{#1\vspace{-2pt}}}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in,label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+  {\Huge \scshape Siddhant Jaiswal} \\ \vspace{4pt}
+  \small
+  +91 8979556941 $|$
+  \href{mailto:sddhantjaiii@gmail.com}{sddhantjaiii@gmail.com} $|$
+  \href{https://www.linkedin.com/in/sddhantjaiii}{LinkedIn} $|$ 
+  \href{https://github.com/sddhantjaiii}{GitHub} $|$ 
+  \href{https://sddhantjaiii.github.io/}{Portfolio} $|$ 
+  \href{https://leetcode.com/u/sddhantjaiii/}{LeetCode}
+\end{center}
+
+%----------SUMMARY----------
+\section{Summary}
+Backend Software Engineer experienced in building scalable APIs, multi-tenant systems, and AI-powered platforms. Strong in Node.js, Go, PostgreSQL, Redis, and Kafka with production experience in authentication, background processing, and third-party API integrations.
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Vellore Institute of Technology}{Expected July 2026}
+{Bachelor of Technology in Computer Science \textbf{(GPA: 8.60/10)}}{}
+\resumeSubHeadingListEnd
+
+%----------EXPERIENCE----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\href{https://www.sniperthink.com}{SniperThink}}{Remote}
+{Backend \& Systems Intern $|$ Voice AI \& Real-Time Systems}{Apr 2025 -- Dec 2025}
+\resumeItemListStart
+\resumeItem{Built event-driven backend system consuming Bolna Voice AI APIs to receive real-time transcripts and call events, enabling downstream analysis and call intelligence.}
+\resumeItem{Designed Redis-backed queue processing system to handle high-throughput message ingestion and asynchronous workflows without blocking live calls.}
+\resumeItem{Implemented conversation-aware AI pipelines using OpenAI prompt\_id and conversation\_id, enabling consistent context across streamed LLM responses.}
+\resumeItem{Streamed LLM tokens in real time and integrated ElevenLabs TTS to synthesize speech incrementally, optimizing latency for voice interactions.}
+\resumeItem{Integrated Plivo telephony SDK into internal dashboard to manage AI-driven calls and real human calls from a unified interface.}
+\resumeItem{Engineered call intelligence layer to analyze transcripts, call outcomes, and interaction metadata for operational insights.}
+\resumeItem{Implemented retry-safe webhook handling and queue-based backpressure to ensure system stability under concurrent call load.}
+\resumeItem{Worked on real-time voice AI systems where latency, retries, and queue backpressure directly affected live calls.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\href{https://wisework.in/}{Wise Work}}{Remote}
+{Software Engineer Trainee}{Apr 2025 -- Oct 2025}
+\resumeItemListStart
+\resumeItem{Built and deployed Python ML models with feature engineering and API integration, improving accuracy by \textbf{15--20\%} and enabling real-time backend consumption.}
+\resumeItem{Worked with text and speech models (TTS pipelines similar to Orpheus-style architectures), integrating inference outputs into backend services via REST APIs.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------PROJECTS----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{\href{https://github.com/ideatheclub1/TheclubFinalBuild}{The Club -- Mobile Service Marketplace Backend}}{Oct 2025 -- Present}
+{Node.js, TypeScript, Supabase (PostgreSQL), Railway, FFmpeg $|$ \href{https://expo.dev/accounts/siddhant.jaiswal/projects/my-expo-app/builds/895486b6-fe54-4254-8d95-1bc236ccbbb3}{APK}}{}
+\resumeItemListStart
+\resumeItem{Architected scalable backend for cross-platform mobile app with \textbf{30+ Supabase API endpoints}, Row Level Security (RLS) policies, and JWT + OAuth authentication serving real-time feeds and messaging.}
+\resumeItem{Built custom \textbf{FFmpeg video processing server} on Railway (Node.js + FFmpeg 7.1) with automatic compression pipeline (CRF 23), dual-quality output (1080p/480p), reducing file sizes by \textbf{40\%} with +faststart for instant streaming.}
+\resumeItem{Integrated Cloudflare R2 and AWS S3 for distributed cloud storage with asynchronous upload handling and CDN optimization for global content delivery.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\href{https://github.com/sddhantjaiii/File_Sharing_and_Management_System}{File Sharing \& Management System}}{Apr 2025}
+{Go, PostgreSQL, Redis, AWS S3 $|$ \href{https://www.youtube.com/watch?v=ezTB_TqruHA}{Video Demo}}{}
+\resumeItemListStart
+\resumeItem{Designed \textbf{secure file-sharing backend} with JWT authentication, Redis caching layer, and Go routines for concurrent upload handling, reducing metadata query latency by \textbf{40\%} through optimized indexing.}
+\resumeItem{Implemented asynchronous background workers for file processing pipelines and automated cleanup jobs, preventing resource contention and storage bloat under high concurrent load.}
+\resumeItemListEnd
+
+\resumeSubheading
+{HRMS Production System -- Enterprise Backend Architecture}{}
+{Django, Python, Celery, Redis, PostgreSQL $|$ \textbf{Lead Backend Architect}}{}
+\resumeItemListStart
+\resumeItem{Designed and scaled \textbf{Django-based backend architecture}, serving Web and Mobile clients with optimized PostgreSQL schema and Redis caching layer, handling face recognition data securely.}
+\resumeItem{Engineered \textbf{Custom Credit System Engine} using Background Scheduler and Middleware to enforce tenant subscription limits with high precision and zero leakage.}
+\resumeItem{Built \textbf{Asynchronous Payroll Processing Pipeline} using Celery workers to handle complex salary computations and ZeptoMail dispatch without blocking main threads.}
+\resumeItemListEnd
+
+\resumeSubheading
+{\href{https://pypi.org/project/time-travel-debugger/}{Time Travel Debugger}}{Feb 2024}
+{Python $|$ \href{https://github.com/sddhantjaiii/Time-Travel-debugger}{GitHub}}{}
+\resumeItemListStart
+\resumeItem{Developed Python library enabling backward code execution stepping with variable state tracking. Published on PyPI: \texttt{pip install time-travel-debugger}}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%----------SKILLS----------
+\section{Technical Skills}
+\resumeSubHeadingListStart
+\item \small{
+\textbf{Languages:} JavaScript/TypeScript, Go, Python, Java \\
+\textbf{Backend Frameworks:} Node.js, Express.js, REST APIs, Microservices Architecture (80+ services) \\
+\textbf{Databases:} PostgreSQL, Prisma ORM, MongoDB, Redis (Caching), Neon Serverless DB \\
+\textbf{Message Queues \& Processing:} Apache Kafka, Redis Queues, Background Workers, Asynchronous Processing \\
+\textbf{Authentication \& Security:} JWT, OAuth 2.0, bcrypt, Row Level Security (RLS), Multi-Tenant Architecture \\
+\textbf{Cloud \& Storage:} AWS (S3, EC2), Railway, Cloudflare R2, Supabase, Docker \\
+\textbf{APIs \& Integrations:} OpenAI API, WhatsApp Business API, Google Calendar/Gmail APIs, Webhook Processing, FFmpeg
+}
+\resumeSubHeadingListEnd
+
+%----------AI SYSTEMS & EXPLORATION----------
+\section{AI Systems \& Exploration}
+\resumeSubHeadingListStart
+\item \small{
+\textbf{RAG \& Vector Databases:} Explored Retrieval-Augmented Generation (RAG) concepts and vector databases for context-aware LLM responses. \\
+\textbf{TTS Experimentation:} Experimented with open-source TTS models (e.g., Orpheus) to understand latency, voice quality, and deployment tradeoffs versus hosted APIs. \\
+\textbf{Inference Patterns:} Evaluated streaming vs batch inference patterns for voice applications.
+}
+\resumeSubHeadingListEnd
+
+%----------LEADERSHIP----------
+\section{Leadership \& Activities}
+\resumeSubHeadingListStart
+\resumeSubheading
+{Founder, LC/NC Community}{Jul 2024 -- Present}
+{Low-Code / No-Code Learning Community}{}
+\resumeItemListStart
+\resumeItem{Founded and led a LC/NC community, onboarding \textbf{100+ students} through workshops and projects.}
+\resumeItemListEnd
+\resumeSubHeadingListEnd
+
+\end{document}
